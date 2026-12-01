@@ -1,11 +1,21 @@
 ---
-title: "professionalwebsite"
+---
+title: "Sourav Shome"
+about:
+  template: jolla
+  image: images/headshot.jpg
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/yourusername
 ---
 
-This is a Quarto website.
+*Graduate Student in Civil Engineering*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+University of British Columbia
 
-```{r}
-1 + 1
-```
+## Education
+
+Graduate Degree, MAsc in Civil Engineering \| University of British Columbia \| Present
+
+Bachelor's Degree, Bsc in Civil Enginerring \| 2023

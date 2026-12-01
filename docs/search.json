@@ -2,8 +2,22 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "professionalwebsite",
+    "title": "Sourav Shome",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "title: “Sourav Shome” about: template: jolla image: images/headshot.jpg links: - icon: github text: GitHub href: https://github.com/yourusername —\nGraduate Student in Civil Engineering\nUniversity of British Columbia"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Sourav Shome",
+    "section": "Education",
+    "text": "Education\nGraduate Degree, MAsc in Civil Engineering | University of British Columbia | Present\nBachelor’s Degree, Bsc in Civil Enginerring | 2023"
+  },
+  {
+    "objectID": "additionalpages/hobbies.html",
+    "href": "additionalpages/hobbies.html",
+    "title": "hobbies",
+    "section": "",
+    "text": "I like to repaire bikes"
   }
 ]

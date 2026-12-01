@@ -1,3 +1,7 @@
+
+
+
+
 project:
   type: website
   output-dir: docs
@@ -5,16 +9,30 @@ project:
 website:
   title: "professionalwebsite"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+        icon: house-door-fill
+      - href: courses.qmd
+        text: Courses
+      - sidebar:hobbies
+      - href: sidehassel.qmd
+        text: Side Hustle
+
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      collapse-level: 2
+      contents:
+        - additionalpages/knitting.qmd
+        - additionalpages/slugging.qmd
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
     toc: true
 
