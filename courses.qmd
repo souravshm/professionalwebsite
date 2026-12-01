@@ -3,3 +3,11 @@ title: "courses"
 format: html
 ---
 
+Current Courses
+
+## at UBC
+
+- Stat 545A
+- Stat 545B
+
+\

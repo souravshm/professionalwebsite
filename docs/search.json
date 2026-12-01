@@ -4,20 +4,81 @@
     "href": "index.html",
     "title": "Sourav Shome",
     "section": "",
-    "text": "title: “Sourav Shome” about: template: jolla image: images/headshot.jpg links: - icon: github text: GitHub href: https://github.com/yourusername —\nGraduate Student in Civil Engineering\nUniversity of British Columbia"
+    "text": "Graduate Research Assistant\nUniversity of British Columbia"
   },
   {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "Sourav Shome",
     "section": "Education",
-    "text": "Education\nGraduate Degree, MAsc in Civil Engineering | University of British Columbia | Present\nBachelor’s Degree, Bsc in Civil Enginerring | 2023"
+    "text": "Education\nGraduate Degree, MAsc in Civil Engineering | University of British Columbia | Present\nBachelor’s Degree, Bsc in Civil Enginerring | EWU | 2023"
   },
   {
-    "objectID": "additionalpages/hobbies.html",
-    "href": "additionalpages/hobbies.html",
-    "title": "hobbies",
+    "objectID": "additionalpages/sidehassel.html",
+    "href": "additionalpages/sidehassel.html",
+    "title": "Sidehassel",
     "section": "",
-    "text": "I like to repaire bikes"
+    "text": "I teach online"
+  },
+  {
+    "objectID": "additionalpages/sidehassel.html#about-my-side-hassel",
+    "href": "additionalpages/sidehassel.html#about-my-side-hassel",
+    "title": "Sidehassel",
+    "section": "",
+    "text": "I teach online"
+  },
+  {
+    "objectID": "additionalpages/biking.html",
+    "href": "additionalpages/biking.html",
+    "title": "Biking",
+    "section": "",
+    "text": "I like to ride a bike around my neighbourhood",
+    "crumbs": [
+      "Biking"
+    ]
+  },
+  {
+    "objectID": "additionalpages/biking.html#about-my-hobby",
+    "href": "additionalpages/biking.html#about-my-hobby",
+    "title": "Biking",
+    "section": "",
+    "text": "I like to ride a bike around my neighbourhood",
+    "crumbs": [
+      "Biking"
+    ]
+  },
+  {
+    "objectID": "additionalpages/cooking.html",
+    "href": "additionalpages/cooking.html",
+    "title": "Cooking",
+    "section": "",
+    "text": "I like to cook new dishes in free time and make my friends try those",
+    "crumbs": [
+      "Cooking"
+    ]
+  },
+  {
+    "objectID": "additionalpages/cooking.html#about-my-hobby",
+    "href": "additionalpages/cooking.html#about-my-hobby",
+    "title": "Cooking",
+    "section": "",
+    "text": "I like to cook new dishes in free time and make my friends try those",
+    "crumbs": [
+      "Cooking"
+    ]
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "courses",
+    "section": "",
+    "text": "Current Courses"
+  },
+  {
+    "objectID": "courses.html#at-ubc",
+    "href": "courses.html#at-ubc",
+    "title": "courses",
+    "section": "at UBC",
+    "text": "at UBC\n\nStat 545A\nStat 545B"
   }
 ]

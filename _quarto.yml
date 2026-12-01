@@ -1,13 +1,9 @@
-
-
-
-
 project:
   type: website
   output-dir: docs
 
 website:
-  title: "professionalwebsite"
+  title: "SS"
   navbar:
     background: primary
     search: true
@@ -18,7 +14,7 @@ website:
       - href: courses.qmd
         text: Courses
       - sidebar:hobbies
-      - href: sidehassel.qmd
+      - href: additionalpages/sidehassel.qmd
         text: Side Hustle
 
   sidebar:
@@ -27,8 +23,8 @@ website:
       style: "docked"
       collapse-level: 2
       contents:
-        - additionalpages/knitting.qmd
-        - additionalpages/slugging.qmd
+        - additionalpages/cooking.qmd
+        - additionalpages/biking.qmd
 
 format:
   html:

@@ -1,5 +1,4 @@
 ---
----
 title: "Sourav Shome"
 about:
   template: jolla
@@ -7,10 +6,10 @@ about:
   links:
     - icon: github
       text: GitHub
-      href: https://github.com/yourusername
+      href: https://github.com/souravshm
 ---
 
-*Graduate Student in Civil Engineering*
+*Graduate Research Assistant*
 
 University of British Columbia
 
@@ -18,4 +17,4 @@ University of British Columbia
 
 Graduate Degree, MAsc in Civil Engineering \| University of British Columbia \| Present
 
-Bachelor's Degree, Bsc in Civil Enginerring \| 2023
+Bachelor's Degree, Bsc in Civil Enginerring \| EWU \| 2023

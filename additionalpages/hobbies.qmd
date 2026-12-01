@@ -1,6 +1,0 @@
----
-title: "hobbies"
-format: html
----
-
-I like to repaire bikes
